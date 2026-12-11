@@ -52,3 +52,4 @@
 - notes/thinking-notes/thi-005.md: 企画と作り始め
 - notes/thinking-notes/thi-006.md: コンセプト再考
 - notes/thinking-notes/thi-007.md: 舞台設定
+- notes/thinking-notes/thi-008.md: 最強主人公に苦難を設ける
